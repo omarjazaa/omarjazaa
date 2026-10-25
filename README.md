@@ -28,7 +28,7 @@
 
 <!-- Social icons section -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/al-jazaa"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://cdn.simpleicons.org/linkedin/0A66C2"/></a>
+  <a href="https://www.linkedin.com/in/al-jazaa"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
   <a href="https://x.com/AlOmar799?t=GXkceDvrKOqBU7GooxPOGg&s=09" alt="X" title="X"><img width="32px" src="https://cdn.simpleicons.org/x/ffffff"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
@@ -52,7 +52,7 @@
   <a href="https://github.com/omarjazaa?tab=followers">
     <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/omarjazaa?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
   <a href="https://github.com/omarjazaa/Simple-View-Counter">
-    <img alt="views" title="GitHub profile views" src="https://freshidea.com/jonah/app/omarjazaa-profile-views"/></a>
+    <img alt="views" title="GitHub profile views" src="https://komarev.com/ghpvc/?username=omarjazaa&label=Profile%20views&color=0e75b6&style=for-the-badge"/></a>
 </p>
 
 <br/>
@@ -450,10 +450,10 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=omarjazaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=omarjazaa&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github.com/omarjazaa/omarjazaa/blob/main/trophies.svg)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=omarjazaa&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github.com/omarjazaa/omarjazaa/blob/main/top-repos.svg)
 
 
 
