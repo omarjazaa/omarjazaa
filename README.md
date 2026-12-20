@@ -1,14 +1,10 @@
 ### Hi there 👋
-[![](https://github.com/omarjazaa/omarjazaa/blob/main/chat.svg)](https://x.com/AlOmar799)
+[X](https://x.com/AlOmar799)
 
  <h3 align="center">A developer interested in Python, Linux, and cybersecurity</h3>
 
 <!-- ![Omar's GitHub stats](https://beautiful-github-homepage.vercel.app/api?username=omarjazaa&theme=dark&show_icons=true) -->
 
-<p align="center">
-  <a href="https://github.com/omarjazaa/beautiful-github-homepage"><picture><img align="" height='150px' src="https://beautiful-github-homepage.vercel.app/api?username=omarjazaa&hide_title=true&show_icons=true&theme=gotham&include_all_commits=true" alt="omarjazaa" /></picture></a>
-  <a href="https://github.com/omarjazaa/beautiful-github-homepage"><picture><img align="" height='150px' src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=omarjazaa&hide_title=false&layout=compact&theme=gotham&count_private=true" /></picture></a>
-</p>
 
 
 <br>
@@ -22,7 +18,7 @@
 
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Omar+Dutta" alt="Omar" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Omar+Al-Jazaa" alt="Omar" /></a>
   <a href="https://github.com/omarjazaa/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Python/Linux/Cybersecurity;Always%20learning%20new%20things;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
 </p>
 
@@ -211,69 +207,61 @@
   
   <!-- https://github.com/ashutosh00710/github-readme-activity-graph -->
 
+  <!-- Activity graph deployment temporarily paused
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="omarjazaa's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=omarjazaa&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
-
-  <h3>⚡ Recent GitHub Activity</h3>
-
-  <!-- https://github.com/jamesgeorge007/github-activity-readme -->
-  <!--START_SECTION:activity-->
-
-1. 🎉 Merged PR [#148](https://github.com/omarjazaa/github-readme-youtube-cards/pull/148) in [omarjazaa/github-readme-youtube-cards](https://github.com/omarjazaa/github-readme-youtube-cards)
-2. 🎉 Merged PR [#619](https://github.com/omarjazaa/github-readme-streak-stats/pull/619) in [omarjazaa/github-readme-streak-stats](https://github.com/omarjazaa/github-readme-streak-stats)
-3. 🗣 Commented on [#619](https://github.com/omarjazaa/github-readme-streak-stats/issues/619) in [omarj…209 tokens truncated…️ Holopin Badges</h2></summary>
-
-  <p><a href="https://holopin.io/@omarjazaa"><img src="https://holopin.me/omarjazaa" alt="@omarjazaa&#39;s Holopin board"></a></p>
-</details>
+-->
+  <!-- Recent activity was truncated and its links need review; Holopin image unavailable -->
+  </details>
 
 # 💻 My favorite tools and technologies
 <div style="display: flex; align-items: flex-start; align: center">
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=react" alt="icon" width="65" height="65" />
       <br>React
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=python" alt="icon" width="65" height="65" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=js" alt="icon" width="65" height="65" />
       <br>JavaScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cpp" alt="icon" width="65" height="65" />
       <br>C++
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=webpack" alt="icon" width="65" height="65" />
       <br>Webpack
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=mysql" alt="icon" width="65" height="65" />
       <br>MySQL
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=ts" alt="icon" width="65" height="65" />
       <br>TypeScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=aws" alt="icon" width="65" height="65" />
       <br>AWS
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=cs" alt="icon" width="65" height="65" />
       <br>C#
     </td>
   </tr>
   <tr>
   <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=django" alt="icon" width="65" height="65" />
       <br>Django
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=github" alt="icon" width="65" height="65" />
       <br>Github
     </td>
     <td align="center" width="96"> 
@@ -357,7 +345,6 @@
 <a href="https://github.com/omarjazaa?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=omarjazaa&theme=gotham&show_icons=true&count_private=true&hide_border=true"  width="48%" alt="@omarjazaa's github-readme-stats"/></a>
 -->
 
-<a href="https://github.com/omarjazaa?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=omarjazaa&theme=gotham&show_icons=true&count_private=true&hide_border=true" width="48%" alt="@omarjazaa's GitHub stats"/></a>
 
 <a href="https://github.com/omarjazaa?tab=stars"><img src="https://streak-stats.demolab.com?user=omarjazaa&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="48%" alt="@omarjazaa's GitHub streak"/></a>
 
@@ -365,13 +352,6 @@
 
 
 
-<!-- activity graph heroku-app start -->
-<p align="center">
-    <a href="https://wakatime.com/@omarjazaa">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=omarjazaa&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Total%20contribution%20graph%20in%20all%20repo" width="95%" alt="activity graph">
-    </a>
-</p>
-<!-- activity graph heroku-app end -->
 
 
 ## Languages and Tools  
@@ -444,17 +424,14 @@
 
 <br/>  
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=omarjazaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com?user=omarjazaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=omarjazaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- Hidden until trophies.svg and top-repos.svg exist
 
 ### 🏆 GitHub Trophies
 ![](https://github.com/omarjazaa/omarjazaa/blob/main/trophies.svg)
 
 ### 🔝 Top Contributed Repo
 ![](https://github.com/omarjazaa/omarjazaa/blob/main/top-repos.svg)
-
+-->
 
 
 <br/>  
