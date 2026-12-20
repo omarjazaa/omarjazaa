@@ -1,7 +1,7 @@
 ### Hi there 👋
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" alt="Tux, the Linux mascot" width="120">
 
-<sub>Tux by Larry Ewing (lewing@isc.tamu.edu) and The GIMP — https://commons.wikimedia.org/wiki/File:Tux.png</sub>
+
 
  <h3 align="center">A developer interested in Python, Linux, and cybersecurity</h3>
 
