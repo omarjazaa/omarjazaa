@@ -1,5 +1,7 @@
 ### Hi there 👋
-[X](https://x.com/AlOmar799)
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" alt="Tux, the Linux mascot" width="120">
+
+<sub>Tux by Larry Ewing (lewing@isc.tamu.edu) and The GIMP — https://commons.wikimedia.org/wiki/File:Tux.png</sub>
 
  <h3 align="center">A developer interested in Python, Linux, and cybersecurity</h3>
 
@@ -26,9 +28,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/al-jazaa"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"/></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://x.com/AlOmar799?t=GXkceDvrKOqBU7GooxPOGg&s=09" alt="X" title="X"><img width="32px" src="https://cdn.simpleicons.org/x/ffffff"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.facebook.com/share/v/1NUWNVxPe6/"><img width="32px" alt="Facebook" title="Facebook" src="https://cdn.simpleicons.org/facebook/1877F2"></a>
+<a href="https://www.facebook.com/share/v/1NUWNVxPe6/"><img width="32px" alt="Facebook" title="Facebook" src="https://cdn.simpleicons.org/facebook/1877F2"></a>
   &#8287;&#8287;&#8287;&#8287;&#8287;
   <a href="https://www.instagram.com/omar.al.jazaa?igsh=aG90YnU4NTJlb2tl"><img width="32px" alt="Instagram" title="Instagram" src="https://cdn.simpleicons.org/instagram/E4405F"/></a>
 </p>
