@@ -1,5 +1,5 @@
 ### Hi there 👋
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" alt="Tux, the Linux mascot" width="120">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" alt="Tux, the Linux mascot" width="120"> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="Arch Linux" width="100"> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="Ubuntu" width="100"> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" alt="Fedora" width="100">
 
 
 
